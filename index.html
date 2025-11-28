@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Recipe Keeper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MODERN RECIPE KEEPER</h1>
+    <nav>
+        <ul>
+            <li><a href="#browse">Recipes</a></li>
+            <li><a href="#submit-recipe">Submit</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="browse">
+    <h2>Find a Recipe</h2>
+
+    <form class="search-form" action="#" method="GET">
+        <input type="text" name="query" placeholder="Search recipes...">
+        <select name="category">
+            <option value="">All Categories</option>
+            <option value="main">Main Dish</option>
+            <option value="dessert">Dessert</option>
+        </select>
+        <button class="search-button" type="submit">Search</button>
+    </form>
+</section>
+
+<section id="recipes">
+    <h2>Latest Recipes</h2>
+
+    <div class="recipe-card">
+        <img src="food.jpg" alt="Recipe Image">
+        <h3>Sample Dish</h3>
+        <span class="rating">★★★★★</span>
+        <p>A short description of this delicious dish goes here.</p>
+        <a href="#" class="view-button">View Recipe</a>
+    </div>
+</section>
+
+<section id="submit-recipe">
+    <h2>Submit Your Recipe</h2>
+
+    <form class="submit-form" action="#" method="POST">
+        <label>Recipe Name</label>
+        <input type="text" required>
+
+        <label>Ingredients</label>
+        <textarea rows="4" required></textarea>
+
+        <label>Instructions</label>
+        <textarea rows="4" required></textarea>
+
+        <button type="submit" class="submit-button">Submit Recipe</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 Recipe Keeper. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
+
